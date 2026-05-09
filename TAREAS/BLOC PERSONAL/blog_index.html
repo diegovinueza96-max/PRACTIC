@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog de Diego – Sistemas & Tecnología</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+<!-- ════════════════════════════
+     HEADER
+════════════════════════════ -->
+<header>
+  <div class="header-top">
+    <h1 class="blog-titulo">Blog de Diego</h1>
+    <p class="blog-tagline">Sistemas · Tecnología</p>
+  </div>
+
+  <!-- Badges -->
+  <div class="header-badges">
+    <span class="badge badge-rojo">Nota: 18</span>
+    <span class="badge badge-gris">Ingeniería en Sistemas</span>
+    <span class="badge badge-gris">U. de Guayaquil</span>
+  </div>
+
+  <!-- Navegación -->
+  <nav aria-label="Navegación principal">
+    <a href="#" class="activo">Inicio</a>
+    <a href="#">Artículos</a>
+    <a href="#">Sobre Mí</a>
+    <a href="#">Contacto</a>
+  </nav>
+</header>
+
+
+<!-- ════════════════════════════
+     CONTENIDO PRINCIPAL
+════════════════════════════ -->
+<div class="contenedor">
+
+  <!-- ── ARTÍCULOS ── -->
+  <main class="articulos">
+
+    <!-- Artículo 1 -->
+    <article class="card-articulo">
+      <h2 class="articulo-titulo">
+        <a href="#">2.4 GHz vs 5 GHz: cuál banda usar y cuándo</a>
+      </h2>
+      <p class="articulo-fecha">Se ha dicho el 5 de mayo, 2025.</p>
+      <div class="articulo-cuerpo">
+        <p>
+          Una de las preguntas más frecuentes de los clientes en soporte técnico es por qué
+          su Wi-Fi "va lento" aunque el plan contratado sea de alta velocidad. La mayoría de
+          las veces la respuesta está en la banda que están usando.
+        </p>
+        <p style="margin-top: .8rem;">
+          La banda <strong>2.4 GHz</strong> tiene mayor alcance y penetra mejor las paredes,
+          pero es más propensa a interferencias y tiene menor velocidad máxima. La banda
+          <strong>5 GHz</strong> ofrece velocidades mucho más altas y menos congestión, pero
+          su alcance es más corto. La recomendación: dispositivos cerca del router en 5 GHz,
+          los lejanos en 2.4 GHz.
+        </p>
+      </div>
+      <hr class="articulo-sep" />
+      <a href="#" class="leer-mas">Leer más →</a>
+    </article>
+
+    <!-- Artículo 2 -->
+    <article class="card-articulo">
+      <h2 class="articulo-titulo">
+        <a href="#">Luces del ONT: qué indica cada indicador y cómo diagnosticar</a>
+      </h2>
+      <p class="articulo-fecha">Se ha dicho el 20 de abril, 2025.</p>
+      <div class="articulo-cuerpo">
+        <p>
+          El ONT (Optical Network Terminal) es el equipo que convierte la señal de fibra óptica
+          en conexión de red para el hogar o negocio. Sus indicadores luminosos son la primera
+          herramienta de diagnóstico antes de escalar un caso a soporte técnico en campo.
+        </p>
+        <p style="margin-top: .8rem;">
+          En términos generales: <strong>PON encendido fijo</strong> indica enlace óptico estable;
+          <strong>PON parpadeando</strong> sugiere pérdida de señal o falla en la fibra;
+          <strong>LOS encendido</strong> es señal de que no hay luz óptica llegando al equipo,
+          lo que generalmente implica revisión física del cable o la roseta. Conocer esto
+          ahorra tiempo tanto al técnico como al cliente.
+        </p>
+      </div>
+      <hr class="articulo-sep" />
+      <a href="#" class="leer-mas">Leer más →</a>
+    </article>
+
+    <!-- Artículo 3 -->
+    <article class="card-articulo">
+      <h2 class="articulo-titulo">
+        <a href="#">PPPoE vs IPoE: diferencias desde el soporte técnico</a>
+      </h2>
+      <p class="articulo-fecha">Se ha dicho el 3 de abril, 2025.</p>
+      <div class="articulo-cuerpo">
+        <p>
+          En el día a día del soporte a clientes de internet, los modos de conexión PPPoE e IPoE
+          aparecen constantemente al configurar routers o diagnosticar fallas de autenticación.
+          Entender la diferencia hace que el proceso sea mucho más ágil.
+        </p>
+        <p style="margin-top: .8rem;">
+          <strong>PPPoE</strong> requiere usuario y contraseña para establecer la sesión; si el
+          cliente cambia el router sin configurarlo correctamente, no tendrá internet aunque el
+          ONT esté en perfecto estado. <strong>IPoE</strong> asigna la IP automáticamente por
+          DHCP, lo que simplifica la configuración pero requiere que el equipo esté registrado
+          por MAC en el sistema del proveedor.
+        </p>
+      </div>
+      <hr class="articulo-sep" />
+      <a href="#" class="leer-mas">Leer más →</a>
+    </article>
+
+  </main>
+
+
+  <!-- ── SIDEBAR ── -->
+  <aside class="sidebar">
+
+    <!-- Sobre el Autor -->
+    <div class="sidebar-card">
+      <div class="autor-header">
+        <!-- Avatar circular (placeholder con inicial) -->
+        <div class="autor-avatar">🧑‍💻</div>
+        <div class="autor-info">
+          <h3>Diego</h3>
+          <span>Naranjal, Ecuador</span>
+        </div>
+      </div>
+      <p class="autor-bio">
+        Estudiante de Ingeniería en Sistemas en la Universidad de Guayaquil.
+        Apasionado por el desarrollo web, las telecomunicaciones y la tecnología
+        en general. Aquí comparto apuntes, proyectos y lo que voy aprendiendo
+        en el camino.
+      </p>
+    </div>
+
+    <!-- Categorías -->
+    <div class="sidebar-card">
+      <h3 class="sidebar-titulo">Categorías</h3>
+      <ul class="categorias-lista">
+        <li>
+          <span class="cat-icon">&lt;/&gt;</span> HTML5
+        </li>
+        <li>
+          <span class="cat-icon">{ }</span> CSS3
+        </li>
+        <li>
+          <span class="cat-icon">☕</span> Java / JavaFX
+        </li>
+        <li>
+          <span class="cat-icon">📊</span> Estadística
+        </li>
+        <li>
+          <span class="cat-icon">🌐</span> Aplicaciones Web
+        </li>
+        <li>
+          <span class="cat-icon">🔧</span> Telecomunicaciones
+        </li>
+      </ul>
+    </div>
+
+  </aside>
+
+</div><!-- fin .contenedor -->
+
+
+<!-- ════════════════════════════
+     FOOTER
+════════════════════════════ -->
+<footer>
+  <div class="footer-redes">
+    <a href="#">🐙 GitHub</a>
+    <a href="#">🐦 Twitter</a>
+    <a href="#">💼 LinkedIn</a>
+  </div>
+  <p>© 2025 Mi Blog Personal · Diego · Naranjal, Ecuador</p>
+</footer>
+
+</body>
+</html>

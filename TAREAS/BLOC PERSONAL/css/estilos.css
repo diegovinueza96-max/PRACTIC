@@ -1,0 +1,322 @@
+/* ══════════════════════════════
+   RESET & VARIABLES
+══════════════════════════════ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --azul-oscuro: #2c3e50;
+  --gris-claro:  #ecf0f1;
+  --rojo:        #e74c3c;
+  --gris-fecha:  #95a5a6;
+  --gris-sep:    #bdc3c7;
+  --blanco:      #ffffff;
+  --texto:       #2c3e50;
+  --texto-light: #555;
+  --sombra:      0 2px 16px rgba(0,0,0,.08);
+}
+
+body {
+  font-family: 'Source Serif 4', Georgia, serif;
+  background: var(--gris-claro);
+  color: var(--texto);
+  min-height: 100vh;
+  line-height: 1.7;
+}
+
+/* ══════════════════════════════
+   HEADER
+══════════════════════════════ */
+header {
+  background: var(--azul-oscuro);
+  padding: 2.5rem 2rem 0;
+  text-align: center;
+}
+
+.header-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  margin-bottom: 1.2rem;
+}
+
+.blog-titulo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--blanco);
+  letter-spacing: -0.5px;
+}
+
+.blog-tagline {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,.55);
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+/* Badge "Nota: 18" */
+.header-badges {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  padding: 3px 12px;
+  border-radius: 20px;
+  letter-spacing: .4px;
+}
+.badge-rojo {
+  background: var(--rojo);
+  color: #fff;
+}
+.badge-gris {
+  background: rgba(255,255,255,.12);
+  color: rgba(255,255,255,.7);
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+/* Barra de navegación */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.25rem;
+  border-top: 1px solid rgba(255,255,255,.1);
+  padding: 0.3rem 0;
+}
+
+nav a {
+  color: rgba(255,255,255,.7);
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: color .2s, background .2s;
+}
+nav a:hover {
+  color: #fff;
+  background: rgba(255,255,255,.08);
+}
+nav a.activo {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ══════════════════════════════
+   LAYOUT PRINCIPAL
+══════════════════════════════ */
+.contenedor {
+  max-width: 1100px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* ══════════════════════════════
+   ARTÍCULOS (columna izquierda)
+══════════════════════════════ */
+.articulos {
+  flex: 1 1 65%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.card-articulo {
+  background: var(--blanco);
+  border-radius: 10px;
+  box-shadow: var(--sombra);
+  padding: 1.8rem 2rem;
+  margin-bottom: 1.5rem;
+  transition: box-shadow .25s;
+}
+.card-articulo:hover {
+  box-shadow: 0 6px 28px rgba(0,0,0,.12);
+}
+
+.articulo-titulo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--azul-oscuro);
+  margin-bottom: 0.35rem;
+  line-height: 1.35;
+}
+.articulo-titulo a {
+  color: inherit;
+  text-decoration: none;
+  transition: color .2s;
+}
+.articulo-titulo a:hover {
+  color: var(--rojo);
+}
+
+.articulo-fecha {
+  font-size: 0.8rem;
+  color: var(--gris-fecha);
+  font-style: italic;
+  margin-bottom: 0.9rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.articulo-cuerpo {
+  font-size: 0.95rem;
+  color: var(--texto-light);
+  line-height: 1.75;
+}
+
+.articulo-sep {
+  border: none;
+  border-top: 1px solid var(--gris-sep);
+  margin: 1.6rem 0 0;
+}
+
+.leer-mas {
+  display: inline-block;
+  margin-top: 1rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--rojo);
+  text-decoration: none;
+  letter-spacing: .3px;
+  transition: opacity .2s;
+}
+.leer-mas:hover { opacity: 0.75; }
+
+/* ══════════════════════════════
+   SIDEBAR (columna derecha)
+══════════════════════════════ */
+.sidebar {
+  flex: 0 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: 1.5rem;
+}
+
+.sidebar-card {
+  background: var(--blanco);
+  border-radius: 10px;
+  box-shadow: var(--sombra);
+  padding: 1.5rem;
+}
+
+/* Sobre el autor */
+.autor-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.autor-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--gris-claro);
+  border: 3px solid var(--azul-oscuro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.8rem;
+  overflow: hidden;
+}
+
+.autor-info h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--azul-oscuro);
+}
+.autor-info span {
+  font-size: 0.78rem;
+  color: var(--gris-fecha);
+  font-family: 'Inter', sans-serif;
+}
+
+.autor-bio {
+  font-size: 0.85rem;
+  color: var(--texto-light);
+  line-height: 1.65;
+  margin-bottom: 1rem;
+}
+
+/* Categorías */
+.sidebar-titulo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--azul-oscuro);
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--gris-sep);
+}
+
+.categorias-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.categorias-lista li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: var(--texto-light);
+  font-family: 'Inter', sans-serif;
+}
+.cat-icon {
+  font-size: 0.85rem;
+  background: var(--gris-claro);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: var(--azul-oscuro);
+  font-weight: 700;
+}
+
+/* ══════════════════════════════
+   FOOTER
+══════════════════════════════ */
+footer {
+  background: var(--azul-oscuro);
+  color: rgba(255,255,255,.6);
+  text-align: center;
+  padding: 1.8rem 1rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+}
+
+.footer-redes {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+.footer-redes a {
+  color: rgba(255,255,255,.5);
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: color .2s;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.footer-redes a:hover { color: rgba(255,255,255,.9); }

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/estilos.css">
+    <title>Formularios</title>
+</head>
+
+<body>
+    <form action="" method="get">
+        <div class="personal">
+            <div class ="ctx-cedula">
+                <label for="txtCedula"> Cedula: </label>
+                <input type="text" id="txtNombres" name="nombres" placeholder="Ingresar cedula - numeros ">
+            </div>
+
+            <div class="ctx-nombres">
+                <label for="txtNombres"> Nombres: </label>
+                <input type="text" id="txtNombres" name="nombres" placeholder="Ingresar nombres">
+            </div>
+        </div>
+
+        <div>
+            <label for="txtDireccion">Direccion</label>
+            <textarea name="direccion" id="txtDireccion" cols="60" rows="5"></textarea>
+        </div>
+
+        <div>
+            <label for="txtEdad">Edad: </label>
+            <input type="number" id="txtEdad" min="18" max="99">
+        </div>
+
+        <div>
+            <label for="txtFech">Fecha Ingreso:</label>
+            <input type="date" id="txtFechaIngreso">
+        </div>
+
+        <div>
+            <label for="cmbConocimientos">Lenguajes</label>
+            <select name="Lenguajes" id="cmbConocimientos">
+                <option values="" 10">Java</option>
+                <option values="" 20">Python</option>
+                <option values="" 30">C#</option>
+                <option values="" 40">JavaScript</option>
+                <option values="" 50">Rust</option>
+            </select>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Genero</legend>
+
+
+
+                <div>
+                    <label for="">Masculino</label>
+                    <input type="radio" values="Masculino">
+
+                    <label for="">Femenino</label>
+                    <input type="radio" values="Femenino">
+                </div>
+
+            </fieldset>
+        </div>
+        <div>
+            <button id="btnEnviar"> Enviar </button>
+        </div>
+    </form>
+</body>
+
+</html>

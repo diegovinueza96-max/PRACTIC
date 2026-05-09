@@ -1,0 +1,29 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box;
+}
+
+.personal{
+    padding: 3px;
+    margin: 5px;
+    width: 25%;
+    border: 1px solid #69BEDB;
+    border-radius: 10px;
+    background-color:#D8FFC7;
+    box-shadow: 2px 2px 2px 1px rgb(0 0 0 / 20%);
+}
+
+.personal > div{
+    color: #6F80C9;
+    font-size: 12px;
+    margin-bottom: auto;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.personal:hover{
+    background-color: aliceblue;
+    color: aqua;
+    
+}

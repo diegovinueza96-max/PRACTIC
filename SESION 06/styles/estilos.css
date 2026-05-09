@@ -1,0 +1,20 @@
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 250px;
+    height: 200px;
+    background-color: magenta;
+}
+
+.item{
+    width: 40px;
+    height: 40px;
+    background-color: orange;
+    border: 1px solid blue;
+}
+
+.item-large{
+    width: 100px;
+}
